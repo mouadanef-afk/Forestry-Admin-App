@@ -1,0 +1,13 @@
+streamlit
+geopandas
+shapely
+pandas
+folium
+streamlit-folium
+matplotlib
+arabic-reshaper
+python-bidi
+python-docx
+fiona
+openpyxl
+supabase
